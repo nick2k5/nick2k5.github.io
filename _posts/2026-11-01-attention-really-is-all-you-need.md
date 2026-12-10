@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Attention (Really) Is All You Need"
+display_title: "Attention (<em>Really</em>) <em>Is</em> All You Need"
 date: 2026-11-01
 image: /assets/images/og/attention.jpg
 description: "Focused human attention is the most powerful force in the world, and it is at an all-time low. On telescreens, soma, scholē, and what an economy built around attention would look like."
