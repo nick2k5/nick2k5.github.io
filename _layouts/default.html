@@ -22,6 +22,7 @@
   {% endif %}
   <meta name="twitter:title" content="{{ og_title }}">
   {% if page.description %}<meta name="twitter:description" content="{{ page.description }}">{% endif %}
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
   <style>
     body {
       font-family: Georgia, "Times New Roman", Times, serif;
